@@ -14,7 +14,7 @@ A two-person project.
 - Additional Tools: CORS · REST API · Cloud model hosting
 
 ### Features:
-- Real-Time Detection – Upload SAR images and instantly receive visual segmentation of oil spills.
+- Fast Detection – Upload SAR images and receive a visual segmentation of oil spills in under three seconds.
 - Deep Learning Models – Includes U-Net, DeepLabv3, and custom CNN architectures trained on annotated datasets.
 - Advanced Metrics – Dice coefficient, IoU, precision, recall, density, area, intensity... all in one detailed response.
 - Visual Output – Returns both processed images and density graphs to help interpret spill severity and spread.
